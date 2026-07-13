@@ -1,0 +1,19 @@
+node_modules/
+.env
+dist/
+out/
+python/venv/
+python/__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+
+# ログ
+*.log
+npm-debug.log*

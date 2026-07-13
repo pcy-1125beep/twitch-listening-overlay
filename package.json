@@ -1,0 +1,16 @@
+{
+  "name": "twitch-listening-overlay",
+  "version": "0.1.0",
+  "description": "英語IRL配信のリスニング学習用リアルタイム字幕・翻訳オーバーレイ",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}

@@ -1,0 +1,95 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif;
+  -webkit-app-region: drag; /* 背景をドラッグしてウィンドウ移動できるように */
+  user-select: none;
+}
+
+html {
+  background: transparent;
+}
+
+body {
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 6px;
+}
+
+#overlay {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.row {
+  font-size: 22px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+  text-shadow:
+    -1px -1px 0 #000, 1px -1px 0 #000,
+    -1px 1px 0 #000, 1px 1px 0 #000,
+    0 0 6px rgba(0, 0, 0, 0.85);
+}
+
+#row-transcript { color: #ffffff; font-size: 18px; }
+#row-translation { color: #ffe08a; }
+
+#row-search {
+  -webkit-app-region: no-drag;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+#search-input {
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  color: #fff;
+  padding: 4px 8px;
+  width: 300px;
+}
+
+#search-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+#search-result {
+  color: #9be89b;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.85);
+}
+
+#controls {
+  -webkit-app-region: no-drag;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+#controls button {
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+#controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#status {
+  font-size: 12px;
+  color: #ddd;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.85);
+}

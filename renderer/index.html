@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<title>Twitch Listening Overlay</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="overlay">
+    <div class="row" id="row-transcript">（開始ボタンを押してください）</div>
+    <div class="row" id="row-translation">翻訳待機中…</div>
+    <div id="row-search">
+      <input id="search-input" type="text" placeholder="わからない単語・フレーズを入力してEnter" />
+      <span id="search-result"></span>
+    </div>
+    <div id="controls">
+      <button id="btn-start">開始</button>
+      <button id="btn-stop" disabled>停止</button>
+      <span id="status"></span>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
