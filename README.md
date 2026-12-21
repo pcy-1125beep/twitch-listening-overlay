@@ -14,7 +14,6 @@
 ## デモ
 
 ![screenshot placeholder](docs/screenshot.png)
-*(スクリーンショットはこちらに配置予定)*
 
 ## 背景・モチベーション
 
